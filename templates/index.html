@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BoomBoxd</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>🎧 BoomBoxd</h1>
+        <p>Search your music universe</p>
+        <button class="theme-toggle" onclick="toggleTheme()">🌙</button>
+    </header>
+
+    <div class="search-box">
+        <input type="text" id="query" placeholder="Search songs, artists, lyrics...">
+        <button onclick="searchBackend()">Search</button>
+        <button id="micBtn" onclick="toggleMic()">🎤 Mic</button>
+    </div>
+
+    <p id="statusText"></p>
+
+    <div id="results" class="results"></div>
+
+</div>
+
+<script src="/static/app.js"></script>
+</body>
+</html>

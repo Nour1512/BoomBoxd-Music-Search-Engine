@@ -1,0 +1,107 @@
+:root {
+    --bg: #121212;
+    --card: rgba(255,255,255,0.05);
+    --text: #ffffff;
+    --accent: #1db954;
+}
+
+.light {
+    --bg: #f5f5f5;
+    --card: rgba(0,0,0,0.05);
+    --text: #111;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, var(--bg), #1c1c1c);
+    color: var(--text);
+    transition: 0.3s;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 2rem;
+}
+
+header {
+    text-align: center;
+    position: relative;
+}
+
+.theme-toggle {
+    position: absolute;
+    right: 0;
+    top: 0;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-top: 2rem;
+}
+
+input {
+    flex: 1;
+    padding: 12px;
+    border-radius: 50px;
+    border: none;
+    background: var(--card);
+    color: var(--text);
+    backdrop-filter: blur(10px);
+}
+
+button {
+    padding: 12px 20px;
+    border-radius: 50px;
+    border: none;
+    background: var(--accent);
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(29,185,84,0.6);
+}
+
+.results {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 2rem;
+}
+
+.result-item {
+    background: var(--card);
+    border-radius: 16px;
+    padding: 15px;
+    text-align: center;
+    backdrop-filter: blur(10px);
+    transition: 0.3s;
+}
+
+.result-item:hover {
+    transform: translateY(-5px);
+}
+
+.result-item img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+audio {
+    width: 100%;
+    margin-top: 10px;
+}
+
+#statusText {
+    margin-top: 10px;
+    color: var(--accent);
+}

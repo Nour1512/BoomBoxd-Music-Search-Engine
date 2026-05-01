@@ -1,0 +1,12 @@
+BOOMBOXD.docx
+# Large binary/generated files
+__pycache__/
+*.pyc
+*.pkl
+lyricsindexer/
+songs_second_file.txt
+packages/
+
+# Large dataset (download separately - see README)
+data/Spotify_Million_Song_Dataset_exported.csv
+data/song_df_normalised.csv
