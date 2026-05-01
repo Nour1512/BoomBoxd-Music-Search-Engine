@@ -111,7 +111,7 @@ BoomBoxd/
 ### Installation
 
 ```bash
-git clone https://github.com/your-username/boomboxd.git
+git clone https://github.com/Nour1512/BoomBoxd-Music-Search-Engine.git
 cd boomboxd
 pip install -r requirements.txt
 ```
